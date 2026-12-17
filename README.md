@@ -6,6 +6,16 @@
 
 > Final Project · Flutter · Provider · GoRouter · REST API · Offline persistence
 
+## Скриншоты
+
+| Курсы | Курс | Моя запись |
+|---|---|---|
+| <img src="docs/screenshots/01_home.png" width="240"> | <img src="docs/screenshots/02_detail.png" width="240"> | <img src="docs/screenshots/03_cart.png" width="240"> |
+
+| Профиль | Тёмная тема | Нет интернета + Retry |
+|---|---|---|
+| <img src="docs/screenshots/04_profile.png" width="240"> | <img src="docs/screenshots/05_dark.png" width="240"> | <img src="docs/screenshots/06_error.png" width="240"> |
+
 ## Возможности
 
 | Экран | Что умеет |
@@ -23,7 +33,7 @@
 | Папки `models/ providers/ screens/ widgets/` | `lib/` (+ `services/`, `router/`, `theme/`, `utils/`) |
 | Null safety, `const` конструкторы, линтер | `analysis_options.yaml` (`prefer_const_constructors` и др.) |
 | 3+ экранов, GoRouter | `lib/router/app_router.dart` — `StatefulShellRoute` + `/product/:id` |
-| Без RenderFlex overflow | `Expanded`/`Flexible`, `maxLines + ellipsis`, `Wrap`, скролл, `ConstrainedBox(maxWidth: 760)` для планшетов |
+| Без RenderFlex overflow | `Expanded`/`Flexible`, `maxLines + ellipsis`, `Wrap`, скролл, `ConstrainedBox(maxWidth: 760)` для планшетов; проверено в `test/layout_test.dart` |
 | Hero + PageView + Pull-to-Refresh | `widgets/product_card.dart`, `widgets/photo_carousel.dart`, `screens/home_screen.dart` |
 | Provider (ChangeNotifier) | `lib/providers/*`, регистрация в `lib/main.dart` (`MultiProvider`) |
 | Синхронизация экранов | «Записаться» на экране курса → бейдж «Запись» в нижней навигации (`screens/main_shell.dart`) |
@@ -95,6 +105,9 @@ lib/
 ```bash
 flutter test
 ```
+
+- `test/widget_test.dart` — `Product.fromJson` (int → double), форматирование цены, «Kill App & Restart» для записи и избранного.
+- `test/layout_test.dart` — проход по всем экранам на маленьком телефоне (320×568), телефоне и планшете в светлой и тёмной теме: ни одного RenderFlex overflow.
 
 GitHub Actions (`.github/workflows/flutter.yml`) на каждый push запускает `flutter analyze`, тесты и собирает release APK (вкладка **Actions → Artifacts**).
 
