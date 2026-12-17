@@ -21,7 +21,7 @@ class ApiService {
 
   final http.Client _client;
 
-  /// GET /api/products.json -> List<Product>
+  /// GET /api/products.json -> `List<Product>`
   Future<List<Product>> fetchProducts() async {
     ApiException? lastError;
 

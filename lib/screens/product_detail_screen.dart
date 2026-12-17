@@ -15,7 +15,7 @@ import '../widgets/piano_keys_strip.dart';
 import '../widgets/state_views.dart';
 
 /// Экран курса. Открывается из ленты (с Hero-анимацией) или по deep link
-/// narxoz://store/product/<id>.
+/// `narxoz://store/product/<id>`.
 class ProductDetailScreen extends StatelessWidget {
   const ProductDetailScreen({
     super.key,
