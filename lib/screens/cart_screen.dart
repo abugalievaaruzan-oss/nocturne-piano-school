@@ -57,7 +57,7 @@ class CartScreen extends StatelessWidget {
         icon: const Icon(Icons.check_circle_outline, size: 40),
         title: const Text('Заявка принята'),
         content: Text(
-          '${profile.name}, мы получили заявку на курсов: $count.\n'
+          '${profile.name}, мы получили вашу заявку (курсов: $count).\n'
           'Администратор позвонит на номер ${profile.phone}, чтобы '
           'согласовать расписание очных занятий.',
         ),
