@@ -1,0 +1,186 @@
+{
+  "school": "Nocturne",
+  "updatedAt": "2026-12-17",
+  "products": [
+    {
+      "id": 1,
+      "title": "Классическое фортепиано",
+      "category": "Классика",
+      "level": "С нуля до продвинутого",
+      "teacher": "Алия Жумабекова",
+      "price": 48000,
+      "lessonsPerMonth": 8,
+      "durationMinutes": 45,
+      "format": "Индивидуально",
+      "rating": 4.9,
+      "description": "Основной курс школы: постановка рук, гаммы и этюды, произведения Баха, Моцарта, Шопена и Чайковского. Программа подбирается под уровень ученика, раз в полгода — отчётный концерт в зале школы.",
+      "images": [
+        "https://raw.githubusercontent.com/abugalievaaruzan-oss/nocturne-piano-school/main/api/images/course_1_1.jpg",
+        "https://raw.githubusercontent.com/abugalievaaruzan-oss/nocturne-piano-school/main/api/images/course_1_2.jpg",
+        "https://raw.githubusercontent.com/abugalievaaruzan-oss/nocturne-piano-school/main/api/images/course_1_3.jpg"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Фортепиано для детей 5–8 лет",
+      "category": "Для детей",
+      "level": "Начальный",
+      "teacher": "Мадина Ержанова",
+      "price": 36000,
+      "lessonsPerMonth": 8,
+      "durationMinutes": 30,
+      "format": "Индивидуально",
+      "rating": 5.0,
+      "description": "Игровой формат: ребёнок знакомится с клавиатурой, нотами и ритмом через песни и сказки. Короткие занятия, чтобы сохранить внимание и интерес. Родители могут присутствовать на уроке.",
+      "images": [
+        "https://raw.githubusercontent.com/abugalievaaruzan-oss/nocturne-piano-school/main/api/images/course_2_1.jpg",
+        "https://raw.githubusercontent.com/abugalievaaruzan-oss/nocturne-piano-school/main/api/images/course_2_2.jpg",
+        "https://raw.githubusercontent.com/abugalievaaruzan-oss/nocturne-piano-school/main/api/images/course_2_3.jpg"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Джазовое фортепиано и импровизация",
+      "category": "Джаз и поп",
+      "level": "Средний",
+      "teacher": "Тимур Касымов",
+      "price": 55000,
+      "lessonsPerMonth": 8,
+      "durationMinutes": 60,
+      "format": "Индивидуально",
+      "rating": 4.8,
+      "description": "Аккорды с септимами, свинг, блюзовая гамма, ii–V–I и основы импровизации. Разбираем стандарты Эллингтона и Гершвина, учимся играть по цифровке.",
+      "images": [
+        "https://raw.githubusercontent.com/abugalievaaruzan-oss/nocturne-piano-school/main/api/images/course_3_1.jpg",
+        "https://raw.githubusercontent.com/abugalievaaruzan-oss/nocturne-piano-school/main/api/images/course_3_2.jpg",
+        "https://raw.githubusercontent.com/abugalievaaruzan-oss/nocturne-piano-school/main/api/images/course_3_3.jpg"
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Поп-аккомпанемент: любимые песни",
+      "category": "Джаз и поп",
+      "level": "С нуля",
+      "teacher": "Тимур Касымов",
+      "price": 42000,
+      "lessonsPerMonth": 4,
+      "durationMinutes": 60,
+      "format": "Индивидуально",
+      "rating": 4.7,
+      "description": "Курс для тех, кто хочет быстро играть любимые песни: аккорды, обращения, ритмические рисунки и аккомпанемент к вокалу. Первую песню целиком — уже через месяц.",
+      "images": [
+        "https://raw.githubusercontent.com/abugalievaaruzan-oss/nocturne-piano-school/main/api/images/course_4_1.jpg",
+        "https://raw.githubusercontent.com/abugalievaaruzan-oss/nocturne-piano-school/main/api/images/course_4_2.jpg",
+        "https://raw.githubusercontent.com/abugalievaaruzan-oss/nocturne-piano-school/main/api/images/course_4_3.jpg"
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Сольфеджио и теория музыки",
+      "category": "Теория",
+      "level": "Любой",
+      "teacher": "Гульнара Абенова",
+      "price": 24000,
+      "lessonsPerMonth": 8,
+      "durationMinutes": 60,
+      "format": "Группа до 6 человек",
+      "rating": 4.8,
+      "description": "Интервалы, аккорды, лады, музыкальный диктант и пение с листа. Помогает быстрее разучивать произведения и понимать, как устроена музыка. Занятия в классе с роялем.",
+      "images": [
+        "https://raw.githubusercontent.com/abugalievaaruzan-oss/nocturne-piano-school/main/api/images/course_5_1.jpg",
+        "https://raw.githubusercontent.com/abugalievaaruzan-oss/nocturne-piano-school/main/api/images/course_5_2.jpg",
+        "https://raw.githubusercontent.com/abugalievaaruzan-oss/nocturne-piano-school/main/api/images/course_5_3.jpg"
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Фортепиано для взрослых",
+      "category": "Для взрослых",
+      "level": "С нуля",
+      "teacher": "Алия Жумабекова",
+      "price": 45000,
+      "lessonsPerMonth": 4,
+      "durationMinutes": 60,
+      "format": "Индивидуально",
+      "rating": 4.9,
+      "description": "Никогда не поздно начать. Удобное расписание по вечерам и выходным, программа под ваши цели — от классики до саундтреков. Без экзаменов и стресса.",
+      "images": [
+        "https://raw.githubusercontent.com/abugalievaaruzan-oss/nocturne-piano-school/main/api/images/course_6_1.jpg",
+        "https://raw.githubusercontent.com/abugalievaaruzan-oss/nocturne-piano-school/main/api/images/course_6_2.jpg",
+        "https://raw.githubusercontent.com/abugalievaaruzan-oss/nocturne-piano-school/main/api/images/course_6_3.jpg"
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Подготовка к поступлению в колледж",
+      "category": "Экзамены",
+      "level": "Продвинутый",
+      "teacher": "Ерлан Сатыбалдиев",
+      "price": 65000,
+      "lessonsPerMonth": 12,
+      "durationMinutes": 60,
+      "format": "Индивидуально",
+      "rating": 4.9,
+      "description": "Программа вступительных экзаменов в музыкальный колледж: полифония, крупная форма, этюд, пьеса, а также сольфеджио и коллоквиум. Пробные прослушивания каждый месяц.",
+      "images": [
+        "https://raw.githubusercontent.com/abugalievaaruzan-oss/nocturne-piano-school/main/api/images/course_7_1.jpg",
+        "https://raw.githubusercontent.com/abugalievaaruzan-oss/nocturne-piano-school/main/api/images/course_7_2.jpg",
+        "https://raw.githubusercontent.com/abugalievaaruzan-oss/nocturne-piano-school/main/api/images/course_7_3.jpg"
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Чтение с листа",
+      "category": "Теория",
+      "level": "Средний",
+      "teacher": "Гульнара Абенова",
+      "price": 30000,
+      "lessonsPerMonth": 4,
+      "durationMinutes": 45,
+      "format": "Индивидуально",
+      "rating": 4.6,
+      "description": "Тренируем навык играть незнакомые ноты сразу: смотреть вперёд, не останавливаться, держать темп. Отдельный блок — аккомпанемент с листа.",
+      "images": [
+        "https://raw.githubusercontent.com/abugalievaaruzan-oss/nocturne-piano-school/main/api/images/course_8_1.jpg",
+        "https://raw.githubusercontent.com/abugalievaaruzan-oss/nocturne-piano-school/main/api/images/course_8_2.jpg",
+        "https://raw.githubusercontent.com/abugalievaaruzan-oss/nocturne-piano-school/main/api/images/course_8_3.jpg"
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Ансамбль: игра в четыре руки",
+      "category": "Ансамбль",
+      "level": "Средний",
+      "teacher": "Ерлан Сатыбалдиев",
+      "price": 38000,
+      "lessonsPerMonth": 4,
+      "durationMinutes": 60,
+      "format": "Дуэт",
+      "rating": 4.8,
+      "description": "Учимся слушать партнёра и играть вместе на одном инструменте или двух роялях. Репертуар — от Шуберта до киномузыки, выступления на концертах школы.",
+      "images": [
+        "https://raw.githubusercontent.com/abugalievaaruzan-oss/nocturne-piano-school/main/api/images/course_9_1.jpg",
+        "https://raw.githubusercontent.com/abugalievaaruzan-oss/nocturne-piano-school/main/api/images/course_9_2.jpg",
+        "https://raw.githubusercontent.com/abugalievaaruzan-oss/nocturne-piano-school/main/api/images/course_9_3.jpg"
+      ]
+    },
+    {
+      "id": 10,
+      "title": "Подготовка к конкурсам",
+      "category": "Экзамены",
+      "level": "Продвинутый",
+      "teacher": "Ерлан Сатыбалдиев",
+      "price": 70000,
+      "lessonsPerMonth": 12,
+      "durationMinutes": 60,
+      "format": "Индивидуально",
+      "rating": 5.0,
+      "description": "Индивидуальная работа над конкурсной программой: интерпретация, сценическое волнение, звук и педализация. Репетиции на сцене концертного зала школы.",
+      "images": [
+        "https://raw.githubusercontent.com/abugalievaaruzan-oss/nocturne-piano-school/main/api/images/course_10_1.jpg",
+        "https://raw.githubusercontent.com/abugalievaaruzan-oss/nocturne-piano-school/main/api/images/course_10_2.jpg",
+        "https://raw.githubusercontent.com/abugalievaaruzan-oss/nocturne-piano-school/main/api/images/course_10_3.jpg"
+      ]
+    }
+  ]
+}
